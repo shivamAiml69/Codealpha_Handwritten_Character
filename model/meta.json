@@ -1,0 +1,16 @@
+{
+  "cnn": {
+    "model_file": "mnist_cnn.keras",
+    "classes_file": "mnist_classes.pkl",
+    "dataset": "mnist",
+    "num_classes": 10,
+    "accuracy": 99.63
+  },
+  "crnn": {
+    "model_file": "emnist_crnn.keras",
+    "classes_file": "emnist_classes.pkl",
+    "dataset": "emnist",
+    "num_classes": 26,
+    "accuracy": 95.56
+  }
+}
